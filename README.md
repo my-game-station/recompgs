@@ -6,12 +6,6 @@
 
 <p align="center"><b>The MyGS repo for legacy recomps.</b></p>
 
-<p align="center">
-  <img src="assets/library.jpg" width="820" alt="The MyGS library on a desktop">
-</p>
-
-<p align="center"><sub>The MyGS library. The games in this picture are invented parodies.</sub></p>
-
 RecompGS is an add-on for [MyGS](https://github.com/my-game-station). It adds a list of recomps to the Store: projects by
 other people that rebuild older games as programs for a PC. In MyGS you can search the list, read about each project,
 set it up and play it from the same library as your other games.
