@@ -18,7 +18,7 @@ RecompGS is an official source, but it does not ship with the app. In the [MyGS]
 open **Settings**, **Sources**, choose **Add source** and enter this address:
 
 ```
-https://mygamestation.app/recompgs/index.json
+https://files.mygamestation.app/recompgs/index.json
 ```
 
 ## What it is, and what it is not
