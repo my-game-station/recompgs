@@ -7,10 +7,10 @@
 <p align="center"><b>Recomps for MyGS: native PC ports built from your own copy of a game.</b></p>
 
 <p align="center">
-  <img src="assets/library.png" width="820" alt="The MyGS library with two games being recompiled">
+  <img src="assets/library.jpg" width="820" alt="The MyGS library on a desktop">
 </p>
 
-<p align="center"><sub>Recompiling in the MyGS library. The games in this picture are made up.</sub></p>
+<p align="center"><sub>The MyGS library. Every game in this picture is an invented parody: none of them is in the list.</sub></p>
 
 ## Add it to MyGS
 
